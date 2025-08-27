@@ -4,7 +4,7 @@ Input Data Format
 This page details the required format for the input data used in this R
 package. The package requires one primary data file (for protein/analyte
 values) and can optionally accept a second file containing experimental
-conditions or metadata.
+conditions or sample metadata.
 
 ## 1. Protein Data File
 
@@ -15,7 +15,7 @@ The structure must follow these rules:
 - **Columns**: The columns should contain both metadata about the
   proteins (e.g., Protein ID, Gene Name, UniProt Accession) and the
   quantitative values for each sample. The column headers for your
-  samples will be used to link to the condition data.
+  samples will be used to link to the condition data. Sample columns must come after analyte metadata columns.
 
 ### Example Protein Data Table
 
@@ -45,7 +45,7 @@ for downstream analysis.
   named `SampleID`.
 - The values in the `SampleID` column **MUST** exactly match the column
   names of the samples in your protein data file (e.g., `Sample_A`,
-  `Sample_B`, etc.).
+  `Sample_B`, etc.). Rows with SampleIDs missing from the data will be dropped. If SampleIDs are missing in the condition file, a new row with all NA entries will be added.
 - Other columns can contain any metadata you wish to associate with your
   samples, such as treatment group, time point, batch, etc.
 
@@ -65,4 +65,4 @@ Example Condition/Metadata Structure
 
 **Important**: A mismatch in sample names between the protein data
 columns and the `SampleID` column in the condition file will result in
-an error. Please ensure they are identical.
+dropped rows or the addition of empty rows. Please ensure they are identical.
