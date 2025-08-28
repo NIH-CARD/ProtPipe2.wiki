@@ -1,6 +1,3 @@
-Input Data Format
-================
-
 This page details the required format for the input data used in this R
 package. The package requires one primary data file (for protein/analyte
 values) and can optionally accept a second file containing experimental
