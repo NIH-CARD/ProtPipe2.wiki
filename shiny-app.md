@@ -1,6 +1,3 @@
-Shiny App Guide: Getting Started
-================
-
 This guide will walk you through the first steps of using the ProtPipe
 Shiny App.
 
