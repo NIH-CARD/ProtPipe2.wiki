@@ -20,7 +20,7 @@ Please select the guide that best fits your needs.
 <tr style="border: none;">
 <td style="width:50%; padding:15px; text-align:center; border: 1px solid #ddd; border-radius: 8px;">
 <h3>
-<a href="./(Shiny-App)">User Guide (No-Code Shiny App)</a>
+<a href="./Shiny-App">User Guide (No-Code Shiny App)</a>
 </h3>
 <p>
 For biologists, researchers, and anyone who wants to analyze their data
