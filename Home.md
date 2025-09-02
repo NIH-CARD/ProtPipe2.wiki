@@ -29,7 +29,7 @@ through an easy-to-use graphical interface without writing any code.
 </td>
 <td style="width:50%; padding:15px; text-align:center; border: 1px solid #ddd; border-radius: 8px;">
 <h3>
-<a href="./(R-Package)">Developer Guide (R Package)</a>
+<a href="./R-Package">Developer Guide (R Package)</a>
 </h3>
 <p>
 For bioinformaticians, data scientists, and R users who want to
