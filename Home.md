@@ -1,6 +1,6 @@
 # Welcome to ProtPipe2
 
-Welcome to the official documentation for `[Your Package Name]`. This
+Welcome to the official documentation for `ProtPipe`. This
 project provides a powerful suite of tools for analyzing proteomics
 data.
 
